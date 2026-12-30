@@ -1,4 +1,4 @@
-# YiXuan Li Portfolio + Blog
+# Yixuan Li Portfolio + Blog
 
 - `index.html`：个人主页
 - `style.css`：主页与共享主题样式
