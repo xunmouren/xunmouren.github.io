@@ -1,307 +1,531 @@
+
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f5f4f0">
-  <meta name="description" content="YiXuan Li - Developer interested in Python, C++, Linux and AI.">
-  <title>YiXuan Li · xunmouren</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1020">
+    <meta name="description" content="YiXuan Li — Developer and curious learner.">
+    <title>YiXuan Li · xunmouren</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <main class="page">
+    <div class="page">
 
-    <!-- Navigation -->
-    <nav class="nav">
-      <a class="logo" href="#">
-        Y. LI <span>/ PERSONAL SITE</span>
-      </a>
+        <!-- Navigation -->
+        <header class="nav">
+            <a class="logo" href="#">Y. LI<span>.</span></a>
 
-      <div class="nav-links">
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
+            <div class="nav-right">
+                <nav class="nav-links">
+                    <a href="#projects" data-i18n="navProjects">Projects</a>
+                    <a href="#about" data-i18n="navAbout">About</a>
+                    <a href="#contact" data-i18n="navContact">Contact</a>
+                </nav>
 
-    <!-- Hero -->
-    <header class="hero">
-      <div class="hero-text">
-        <p class="eyebrow">HELLO, I'M</p>
+                <div class="settings">
+                    <button class="control-btn" id="languageToggle" type="button" aria-label="Switch language">
+                        中文
+                    </button>
+                    <button class="control-btn theme-btn" id="themeToggle" type="button" aria-label="Switch theme">
+                        <span class="theme-icon">☀</span>
+                        <span class="theme-label">Light</span>
+                    </button>
+                </div>
+            </div>
+        </header>
 
-        <h1>YiXuan Li.</h1>
+        <main>
+            <!-- Hero -->
+            <section class="hero">
+                <div class="hero-text">
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        <span data-i18n="heroEyebrow">WELCOME TO MY SPACE</span>
+                    </div>
 
-        <p class="hero-subtitle">
-          Developer & curious learner.
-        </p>
+                    <h1>
+                        <span data-i18n="heroGreeting">Hi, I'm</span>
+                        <span class="accent-name">YiXuan Li.</span>
+                    </h1>
 
-        <p class="intro">
-          写 Python 和 C++，平时在 Linux 下折腾。
-          喜欢把想法变成实际可用的小工具，也在持续探索
-          AI 和软件开发。
-        </p>
+                    <h2 data-i18n="heroSubtitle">Developer & curious learner.</h2>
 
-        <div class="tags">
-          <span>Python</span>
-          <span>C++</span>
-          <span>Shell</span>
-          <span>Linux</span>
-          <span>AI / ML</span>
-        </div>
-      </div>
+                    <p data-i18n="heroDescription">
+                        I write Python and C++, spend quite a bit of time exploring Linux,
+                        and enjoy building desktop tools and experimenting with AI.
+                    </p>
 
-      <div class="hero-meta">
-        <div class="meta-item">
-          <span class="meta-label">GITHUB</span>
-          <a class="meta-value"
-             href="https://github.com/xunmouren"
-             target="_blank"
-             rel="noopener noreferrer">
-            @xunmouren ↗
-          </a>
-        </div>
+                    <div class="hero-actions">
+                        <a class="primary-btn" href="#projects" data-i18n="heroButton">
+                            Explore my work <span>↗</span>
+                        </a>
+                        <a class="text-link" href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+                    </div>
+                </div>
 
-        <div class="meta-item">
-          <span class="meta-label">FOCUS</span>
-          <span class="meta-value">
-            AI · Linux · Desktop Tools
-          </span>
-        </div>
+                <div class="hero-meta">
+                    <div class="meta-card">
+                        <span class="meta-label" data-i18n="metaLocation">BASED IN</span>
+                        <strong data-i18n="metaLocationValue">Somewhere on Earth</strong>
+                    </div>
+                    <div class="meta-card">
+                        <span class="meta-label" data-i18n="metaFocus">FOCUS</span>
+                        <strong data-i18n="metaFocusValue">Development · AI · Linux</strong>
+                    </div>
+                    <div class="meta-card">
+                        <span class="meta-label" data-i18n="metaStatus">CURRENT STATUS</span>
+                        <strong>
+                            <span class="status-dot"></span>
+                            <span data-i18n="metaStatusValue">Always learning</span>
+                        </strong>
+                    </div>
+                </div>
+            </section>
 
-        <div class="meta-item">
-          <span class="meta-label">TOOLS</span>
-          <span class="meta-value">
-            VS Code · VS · Vim
-          </span>
-        </div>
+            <!-- Quick Info -->
+            <section class="info-grid">
+                <article class="info-card">
+                    <div class="card-icon">⌘</div>
+                    <h3 data-i18n="infoGithubTitle">Find me on GitHub</h3>
+                    <p data-i18n="infoGithubDescription">Code, experiments and projects.</p>
+                    <a href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer">
+                        @xunmouren ↗
+                    </a>
+                </article>
 
-        <div class="meta-item">
-          <span class="meta-label">STATUS</span>
-          <span class="meta-value">
-            Always learning
-          </span>
-        </div>
-      </div>
-    </header>
+                <article class="info-card">
+                    <div class="card-icon">⌨</div>
+                    <h3 data-i18n="infoStackTitle">Main Stack</h3>
+                    <p data-i18n="infoStackDescription">Python, C++, Shell and Linux.</p>
+                    <span class="card-foot">Python · C++ · Linux</span>
+                </article>
 
-    <!-- Information Cards -->
-    <section class="info-grid">
-      <a class="info-card"
-         href="https://github.com/xunmouren"
-         target="_blank"
-         rel="noopener noreferrer">
+                <article class="info-card">
+                    <div class="card-icon">✳</div>
+                    <h3 data-i18n="infoInterestTitle">Interests</h3>
+                    <p data-i18n="infoInterestDescription">AI, automation and desktop tools.</p>
+                    <span class="card-foot" data-i18n="infoInterestFoot">Building things that work.</span>
+                </article>
+            </section>
 
-        <div class="info-card-top">
-          <span>GITHUB</span>
-          <span class="info-icon">↗</span>
-        </div>
+            <!-- Projects -->
+            <section class="section reveal" id="projects">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-index">01 / WORK</span>
+                        <h2 data-i18n="projectsTitle">Selected Projects</h2>
+                    </div>
+                    <span class="section-note" data-i18n="projectsNote">A few things I've worked on</span>
+                </div>
 
-        <h3>@xunmouren</h3>
-        <p>Code, projects & experiments.</p>
-      </a>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">PROJECT / 01</span>
+                            <span class="project-symbol">↗</span>
+                        </div>
 
-      <div class="info-card">
-        <div class="info-card-top">
-          <span>MAIN STACK</span>
-          <span class="info-icon">⌘</span>
-        </div>
+                        <h3>TodoManager</h3>
+                        <p data-i18n="todoDescription">
+                            A desktop task management application built with Python and PySide6.
+                            Focused on a clean interface and practical daily workflows.
+                        </p>
 
-        <h3>Python / C++</h3>
-        <p>Building tools and applications.</p>
-      </div>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>PySide6</span>
+                            <span>uv</span>
+                        </div>
 
-      <div class="info-card">
-        <div class="info-card-top">
-          <span>ENVIRONMENT</span>
-          <span class="info-icon">⌁</span>
-        </div>
+                        <a href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span data-i18n="projectView">View on GitHub</span> <span>↗</span>
+                        </a>
+                    </article>
 
-        <h3>Linux</h3>
-        <p>Development and daily exploration.</p>
-      </div>
-    </section>
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">PROJECT / 02</span>
+                            <span class="project-symbol">↗</span>
+                        </div>
 
-    <!-- Projects -->
-    <section class="section" id="projects">
-      <div class="section-head">
-        <h2>Selected Projects</h2>
-        <span class="section-note">01 — 02 / PROJECTS</span>
-      </div>
+                        <h3>EAM-System</h3>
+                        <p data-i18n="eamDescription">
+                            An employee activity management system built with Python,
+                            designed to organize and manage activity-related information.
+                        </p>
 
-      <div class="project-grid">
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Management</span>
+                            <span>Application</span>
+                        </div>
 
-        <a class="project-card"
-           href="https://github.com/xunmouren/TodoManager"
-           target="_blank"
-           rel="noopener noreferrer">
+                        <a href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span data-i18n="projectView">View on GitHub</span> <span>↗</span>
+                        </a>
+                    </article>
+                </div>
+            </section>
 
-          <div class="project-card-top">
-            <span class="project-index">PROJECT / 01</span>
-            <span class="project-arrow">↗</span>
-          </div>
+            <!-- About -->
+            <section class="section reveal" id="about">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-index">02 / ABOUT</span>
+                        <h2 data-i18n="aboutTitle">A little about me</h2>
+                    </div>
+                </div>
 
-          <div class="project-card-content">
-            <h3>TodoManager</h3>
+                <div class="about-content">
+                    <p data-i18n="aboutDescription">
+                        I'm interested in software development, Linux and the possibilities
+                        of AI. I enjoy understanding how things work, trying new technologies,
+                        and turning small ideas into useful tools.
+                    </p>
+                </div>
+            </section>
 
-            <p>
-              基于 Python + PySide6 的桌面待办事项管理工具，
-              使用 uv 管理依赖，专注于本地使用和简洁交互。
-            </p>
-          </div>
+            <!-- Tech Stack -->
+            <section class="section reveal">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-index">03 / TOOLBOX</span>
+                        <h2 data-i18n="stackTitle">Tech Stack</h2>
+                    </div>
+                </div>
 
-          <div class="card-tags">
-            <span>Python</span>
-            <span>PySide6</span>
-            <span>uv</span>
-          </div>
-        </a>
+                <div class="stack-grid">
+                    <div class="stack-item">
+                        <span class="stack-icon">01</span>
+                        <div>
+                            <strong data-i18n="stackLanguages">Languages</strong>
+                            <p>Python / C++ / Shell</p>
+                        </div>
+                    </div>
 
-        <a class="project-card"
-           href="https://github.com/xunmouren/EAM-System"
-           target="_blank"
-           rel="noopener noreferrer">
+                    <div class="stack-item">
+                        <span class="stack-icon">02</span>
+                        <div>
+                            <strong data-i18n="stackEnvironment">Environment</strong>
+                            <p>Linux / Windows</p>
+                        </div>
+                    </div>
 
-          <div class="project-card-top">
-            <span class="project-index">PROJECT / 02</span>
-            <span class="project-arrow">↗</span>
-          </div>
+                    <div class="stack-item">
+                        <span class="stack-icon">03</span>
+                        <div>
+                            <strong data-i18n="stackTools">Tools</strong>
+                            <p>VS Code / Visual Studio / Vim</p>
+                        </div>
+                    </div>
 
-          <div class="project-card-content">
-            <h3>EAM-System</h3>
+                    <div class="stack-item">
+                        <span class="stack-icon">04</span>
+                        <div>
+                            <strong data-i18n="stackInterests">Interests</strong>
+                            <p data-i18n="stackInterestsValue">AI / Automation / Desktop Apps</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-            <p>
-              使用 Python 实现的员工活动管理系统，
-              涉及后台管理和活动流程记录。
-            </p>
-          </div>
+            <!-- Currently -->
+            <section class="section reveal">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-index">04 / NOW</span>
+                        <h2 data-i18n="currentlyTitle">Currently</h2>
+                    </div>
+                </div>
 
-          <div class="card-tags">
-            <span>Python</span>
-            <span>Backend</span>
-            <span>Management</span>
-          </div>
-        </a>
+                <ul class="timeline">
+                    <li>
+                        <span class="timeline-dot"></span>
+                        <div>
+                            <strong data-i18n="nowOneTitle">Building small tools</strong>
+                            <p data-i18n="nowOneDescription">Working on practical applications and personal projects.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="timeline-dot"></span>
+                        <div>
+                            <strong data-i18n="nowTwoTitle">Exploring AI</strong>
+                            <p data-i18n="nowTwoDescription">Learning about AI technologies and their applications.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="timeline-dot"></span>
+                        <div>
+                            <strong data-i18n="nowThreeTitle">Learning by building</strong>
+                            <p data-i18n="nowThreeDescription">Trying things out, solving problems and improving along the way.</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
 
-      </div>
-    </section>
+            <!-- Contact -->
+            <section class="section reveal" id="contact">
+                <div class="contact-box">
+                    <div>
+                        <span class="section-index">05 / CONTACT</span>
+                        <h2 data-i18n="contactTitle">Have something in mind?</h2>
+                        <p data-i18n="contactDescription">
+                            Feel free to reach out through GitHub issues or pull requests.
+                        </p>
+                    </div>
 
-    <!-- Tech Stack -->
-    <section class="section" id="about">
-      <div class="section-head">
-        <h2>Tech Stack</h2>
-        <span class="section-note">WHAT I USE</span>
-      </div>
+                    <a href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                        <span data-i18n="contactButton">Find me on GitHub</span>
+                        <span>↗</span>
+                    </a>
+                </div>
+            </section>
+        </main>
 
-      <div class="stack-grid">
+        <!-- Footer -->
+        <footer class="footer">
+            <span>© 2026 YiXuan Li</span>
+            <span data-i18n="footerText">Designed and built with care.</span>
+            <a href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer">
+                GITHUB ↗
+            </a>
+        </footer>
+    </div>
 
-        <div class="stack-item">
-          <h3>LANGUAGES</h3>
-          <p>Python / C++ / Shell</p>
-        </div>
+    <script>
+        // Translation dictionary
+        const translations = {
+            en: {
+                navProjects: "Projects",
+                navAbout: "About",
+                navContact: "Contact",
 
-        <div class="stack-item">
-          <h3>ENVIRONMENT</h3>
-          <p>Linux 日常使用与开发</p>
-        </div>
+                heroEyebrow: "WELCOME TO MY SPACE",
+                heroGreeting: "Hi, I'm",
+                heroSubtitle: "Developer & curious learner.",
+                heroDescription: "I write Python and C++, spend quite a bit of time exploring Linux, and enjoy building desktop tools and experimenting with AI.",
+                heroButton: "Explore my work",
 
-        <div class="stack-item">
-          <h3>EDITOR</h3>
-          <p>VS Code / Visual Studio / Vim</p>
-        </div>
+                metaLocation: "BASED IN",
+                metaLocationValue: "Somewhere on Earth",
+                metaFocus: "FOCUS",
+                metaFocusValue: "Development · AI · Linux",
+                metaStatus: "CURRENT STATUS",
+                metaStatusValue: "Always learning",
 
-        <div class="stack-item">
-          <h3>INTERESTS</h3>
-          <p>AI 应用、自动化、桌面工具</p>
-        </div>
+                infoGithubTitle: "Find me on GitHub",
+                infoGithubDescription: "Code, experiments and projects.",
+                infoStackTitle: "Main Stack",
+                infoStackDescription: "Python, C++, Shell and Linux.",
+                infoInterestTitle: "Interests",
+                infoInterestDescription: "AI, automation and desktop tools.",
+                infoInterestFoot: "Building things that work.",
 
-      </div>
-    </section>
+                projectsTitle: "Selected Projects",
+                projectsNote: "A few things I've worked on",
+                todoDescription: "A desktop task management application built with Python and PySide6. Focused on a clean interface and practical daily workflows.",
+                eamDescription: "An employee activity management system built with Python, designed to organize and manage activity-related information.",
+                projectView: "View on GitHub",
 
-    <!-- Currently -->
-    <section class="section">
-      <div class="section-head">
-        <h2>Currently</h2>
-        <span class="section-note">2026 / NOW</span>
-      </div>
+                aboutTitle: "A little about me",
+                aboutDescription: "I'm interested in software development, Linux and the possibilities of AI. I enjoy understanding how things work, trying new technologies, and turning small ideas into useful tools.",
 
-      <ul class="timeline">
+                stackTitle: "Tech Stack",
+                stackLanguages: "Languages",
+                stackEnvironment: "Environment",
+                stackTools: "Tools",
+                stackInterests: "Interests",
+                stackInterestsValue: "AI / Automation / Desktop Apps",
 
-        <li>
-          <span class="time">2026</span>
+                currentlyTitle: "Currently",
+                nowOneTitle: "Building small tools",
+                nowOneDescription: "Working on practical applications and personal projects.",
+                nowTwoTitle: "Exploring AI",
+                nowTwoDescription: "Learning about AI technologies and their applications.",
+                nowThreeTitle: "Learning by building",
+                nowThreeDescription: "Trying things out, solving problems and improving along the way.",
 
-          <div>
-            <strong>持续写小工具</strong>
-            <p>
-              围绕 Python 桌面程序和日常效率工具，
-              整理一些可复用的小模块。
-            </p>
-          </div>
-        </li>
+                contactTitle: "Have something in mind?",
+                contactDescription: "Feel free to reach out through GitHub issues or pull requests.",
+                contactButton: "Find me on GitHub",
 
-        <li>
-          <span class="time">NOW</span>
+                footerText: "Designed and built with care."
+            },
 
-          <div>
-            <strong>AI 方向学习中</strong>
-            <p>
-              关注 AI 应用和 Linux 开发环境，
-              偶尔记录一些实践。
-            </p>
-          </div>
-        </li>
+            zh: {
+                navProjects: "项目",
+                navAbout: "关于",
+                navContact: "联系",
 
-      </ul>
-    </section>
+                heroEyebrow: "欢迎来到我的个人空间",
+                heroGreeting: "你好，我是",
+                heroSubtitle: "开发者，也是一名持续学习者。",
+                heroDescription: "平时使用 Python 和 C++ 编写程序，也喜欢折腾 Linux、开发桌面小工具，以及探索 AI 相关技术。",
+                heroButton: "看看我的项目",
 
-    <!-- Contact -->
-    <section class="section" id="contact">
-      <div class="section-head">
-        <h2>Get in Touch</h2>
-      </div>
+                metaLocation: "所在位置",
+                metaLocationValue: "地球某处",
+                metaFocus: "关注方向",
+                metaFocusValue: "开发 · AI · Linux",
+                metaStatus: "当前状态",
+                metaStatusValue: "持续学习中",
 
-      <div class="contact-box">
-        <p>
-          主要活跃在 GitHub，有问题欢迎开 Issue 或提交 PR。
-        </p>
+                infoGithubTitle: "在 GitHub 找到我",
+                infoGithubDescription: "代码、实验和个人项目。",
+                infoStackTitle: "主要技术栈",
+                infoStackDescription: "Python、C++、Shell 和 Linux。",
+                infoInterestTitle: "感兴趣的方向",
+                infoInterestDescription: "AI、自动化和桌面工具。",
+                infoInterestFoot: "把想法变成实用工具。",
 
-        <a class="button"
-           href="https://github.com/xunmouren"
-           target="_blank"
-           rel="noopener noreferrer">
-          Visit GitHub <span>↗</span>
-        </a>
-      </div>
-    </section>
+                projectsTitle: "项目展示",
+                projectsNote: "一些正在做或做过的项目",
+                todoDescription: "使用 Python 和 PySide6 开发的桌面待办事项管理工具，注重简洁的界面和实用的日常操作。",
+                eamDescription: "使用 Python 开发的员工活动管理系统，用于整理和管理活动相关信息。",
+                projectView: "在 GitHub 查看",
 
-    <!-- Footer -->
-    <footer class="footer">
-      <span>© 2026 YiXuan Li</span>
-      <span>BUILT WITH HTML & CSS</span>
-    </footer>
+                aboutTitle: "关于我",
+                aboutDescription: "我对软件开发、Linux 和 AI 技术很感兴趣。喜欢研究事物的运行原理，尝试新技术，并把一些小想法逐渐做成真正能用的工具。",
 
-  </main>
+                stackTitle: "技术栈",
+                stackLanguages: "编程语言",
+                stackEnvironment: "使用环境",
+                stackTools: "开发工具",
+                stackInterests: "关注方向",
+                stackInterestsValue: "AI / 自动化 / 桌面应用",
 
-  <!-- Scroll Animation -->
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
+                currentlyTitle: "最近在做",
+                nowOneTitle: "开发一些小工具",
+                nowOneDescription: "持续完善实用应用和个人项目。",
+                nowTwoTitle: "探索 AI 技术",
+                nowTwoDescription: "学习 AI 相关技术及其实际应用。",
+                nowThreeTitle: "在实践中学习",
+                nowThreeDescription: "尝试新事物、解决问题，并不断改进。",
+
+                contactTitle: "有想交流的事情？",
+                contactDescription: "欢迎通过 GitHub Issue 或 Pull Request 与我交流。",
+                contactButton: "在 GitHub 找到我",
+
+                footerText: "用心设计与构建。"
+            }
+        };
+
+        const html = document.documentElement;
+        const themeToggle = document.getElementById("themeToggle");
+        const languageToggle = document.getElementById("languageToggle");
+
+        // Read saved settings
+        function getSavedValue(key, fallback) {
+            try {
+                return localStorage.getItem(key) || fallback;
+            } catch {
+                return fallback;
+            }
         }
-      });
-    }, {
-      threshold: 0.12
-    });
 
-    document.querySelectorAll(
-      ".section, .stack-item, .timeline li, .contact-box"
-    ).forEach((element) => {
-      element.classList.add("reveal");
-      observer.observe(element);
-    });
-  </script>
+        // Theme
+        function setTheme(theme) {
+            html.dataset.theme = theme;
 
+            const isDark = theme === "dark";
+            const icon = themeToggle.querySelector(".theme-icon");
+            const label = themeToggle.querySelector(".theme-label");
+
+            icon.textContent = isDark ? "☀" : "☾";
+            label.textContent = isDark ? "Light" : "Dark";
+
+            themeToggle.setAttribute(
+                "aria-label",
+                isDark ? "Switch to light theme" : "Switch to dark theme"
+            );
+
+            document.querySelector('meta[name="theme-color"]')
+                .setAttribute("content", isDark ? "#0b1020" : "#f5f7fb");
+
+            try {
+                localStorage.setItem("portfolio-theme", theme);
+            } catch {}
+        }
+
+        themeToggle.addEventListener("click", () => {
+            const nextTheme = html.dataset.theme === "dark" ? "light" : "dark";
+            setTheme(nextTheme);
+        });
+
+        // Language
+        function setLanguage(language) {
+            const dictionary = translations[language] || translations.en;
+
+            html.lang = language;
+
+            document.querySelectorAll("[data-i18n]").forEach(element => {
+                const key = element.dataset.i18n;
+                if (dictionary[key]) {
+                    element.textContent = dictionary[key];
+                }
+            });
+
+            languageToggle.textContent = language === "en" ? "中文" : "EN";
+            languageToggle.setAttribute(
+                "aria-label",
+                language === "en" ? "切换到中文" : "Switch to English"
+            );
+
+            document.title = language === "en"
+                ? "YiXuan Li · xunmouren"
+                : "YiXuan Li · 个人主页";
+
+            try {
+                localStorage.setItem("portfolio-language", language);
+            } catch {}
+        }
+
+        languageToggle.addEventListener("click", () => {
+            const nextLanguage = html.lang === "en" ? "zh" : "en";
+            setLanguage(nextLanguage);
+        });
+
+        // Scroll reveal
+        function initReveal() {
+            const elements = document.querySelectorAll(
+                ".section, .info-card, .project-card, .stack-item, .timeline li, .contact-box"
+            );
+
+            elements.forEach((element, index) => {
+                element.classList.add("reveal");
+                element.style.transitionDelay = `${(index % 3) * 80}ms`;
+            });
+
+            if (
+                window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+                !("IntersectionObserver" in window)
+            ) {
+                elements.forEach(element => element.classList.add("visible"));
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: "0px 0px -35px 0px"
+            });
+
+            elements.forEach(element => observer.observe(element));
+        }
+
+        // Initialize
+        setTheme(getSavedValue("portfolio-theme", "dark"));
+        setLanguage(getSavedValue("portfolio-language", "en"));
+        initReveal();
+    </script>
 </body>
 </html>
