@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#0b1020">
+<meta name="description" content="Notes, projects and things I've learned."><title>Blog · YiXuan Li</title>
+<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="blog.css">
+</head><body><div class="page">{nav}
+<main class="blog-main">
+  <div class="blog-intro"><span class="blog-kicker">NOTES & THOUGHTS</span><h1 class="blog-title" data-en="Writing" data-zh="博客">Writing</h1><p class="blog-subtitle" data-en="Notes on programming, projects, Linux and things I learn along the way." data-zh="记录编程、项目开发、Linux，以及学习过程中的一些想法。">Notes on programming, projects, Linux and things I learn along the way.</p></div>
+  <div class="blog-tools"><div class="blog-filters" aria-label="Filter posts"><button class="blog-filter" data-category="all" aria-pressed="true">All / 全部</button><button class="blog-filter" data-category="Programming" aria-pressed="false">Programming</button><button class="blog-filter" data-category="Projects" aria-pressed="false">Projects</button><button class="blog-filter" data-category="Linux" aria-pressed="false">Linux</button></div><input class="blog-search" id="blogSearch" type="search" placeholder="Search articles..." aria-label="Search articles"></div>
+  <div class="blog-list" id="blogList">
+    <a class="blog-card" href="posts/starting-a-blog.html" data-category="Projects" data-search="starting a personal blog portfolio markdown static website"><div class="blog-meta"><time datetime="2026-12-30">2026.12.30</time><span class="blog-category" data-en="Projects" data-zh="项目">Projects</span><span>3 min read</span></div><h2 data-en="Building a small personal blog" data-zh="为个人主页增加一个博客">Building a small personal blog</h2><p data-en="Why I decided to add a writing space to my portfolio, and how I plan to keep it simple." data-zh="为什么决定给个人主页增加一个写作空间，以及如何用简单的方式维护它。">Why I decided to add a writing space to my portfolio, and how I plan to keep it simple.</p><div class="blog-card-tags"><span>#Portfolio</span><span>#Web</span><span>#Notes</span></div></a>
+    <a class="blog-card" href="posts/learning-by-building.html" data-category="Programming" data-search="learning programming python c cpp projects practice"><div class="blog-meta"><time datetime="2026-12-30">2026.12.30</time><span class="blog-category" data-en="Programming" data-zh="编程">Programming</span><span>4 min read</span></div><h2 data-en="Learning by building small tools" data-zh="通过开发小工具来学习">Learning by building small tools</h2><p data-en="A few thoughts on turning what I learn into practical projects instead of only collecting notes." data-zh="一些关于如何把学到的知识变成真正可用的项目，而不只是收集笔记的想法。">A few thoughts on turning what I learn into practical projects instead of only collecting notes.</p><div class="blog-card-tags"><span>#Python</span><span>#C++</span><span>#Projects</span></div></a>
+  </div><p class="blog-empty" id="blogEmpty" hidden>No matching posts found.</p>
+</main>
+<footer class="footer"><span>© 2026 YiXuan Li</span><span data-en="Designed and built with care." data-zh="用心设计与构建。">Designed and built with care.</span><a href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></footer>
+</div>
+{common_js}
+<script>
+const cards = [...document.querySelectorAll('.blog-card')]; const search = document.getElementById('blogSearch'); let category = 'all';
+function filterPosts() { const q = search.value.trim().toLowerCase(); let count = 0; cards.forEach(card => { const ok = (category === 'all' || card.dataset.category === category) && (!q || (card.dataset.search + ' ' + card.textContent).toLowerCase().includes(q)); card.hidden = !ok; if (ok) count++; }); document.getElementById('blogEmpty').hidden = count !== 0; }
+document.querySelectorAll('.blog-filter').forEach(btn => btn.addEventListener('click', () => { category = btn.dataset.category; document.querySelectorAll('.blog-filter').forEach(b => b.setAttribute('aria-pressed', String(b === btn))); filterPosts(); })); search.addEventListener('input', filterPosts);
+</script></body></html>
