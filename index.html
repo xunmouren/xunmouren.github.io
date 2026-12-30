@@ -1,20 +1,35 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f4f0">
+  <meta name="description" content="YiXuan Li's personal website. Developer interested in Python, C++, Linux and AI.">
   <title>YiXuan Li · xunmouren</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="page">
+
+    <nav class="nav">
+      <a class="logo" href="#">Y. LI <span>/ PERSONAL SITE</span></a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
     <header class="hero">
       <div class="hero-text">
-        <p class="eyebrow">xunmouren</p>
-        <h1>YiXuan Li</h1>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>YiXuan Li.</h1>
+        <p class="hero-subtitle">Developer & curious learner.</p>
         <p class="intro">
-          写 Python 和 C++，平时在 Linux 下折腾。最近主要在碰 AI 相关的东西，
-          也会做一些桌面小工具。
+          写 Python 和 C++，平时在 Linux 下折腾。
+          喜欢把想法变成实际可用的小工具，也在持续探索
+          AI 和软件开发。
         </p>
         <div class="tags">
           <span>Python</span>
@@ -24,82 +39,102 @@
           <span>AI / ML</span>
         </div>
       </div>
+
       <div class="hero-meta">
         <div class="meta-item">
-          <span class="meta-label">GitHub</span>
-          <a href="https://github.com/xunmouren" target="_blank" rel="noopener">@xunmouren</a>
+          <span class="meta-label">GITHUB</span>
+          <a class="meta-value" href="https://github.com/xunmouren"
+             target="_blank" rel="noopener noreferrer">@xunmouren ↗</a>
         </div>
         <div class="meta-item">
-          <span class="meta-label">Focus</span>
-          <span>AI · Linux · Desktop Tools</span>
+          <span class="meta-label">FOCUS</span>
+          <span class="meta-value">AI · Linux · Desktop Tools</span>
         </div>
         <div class="meta-item">
-          <span class="meta-label">Tools</span>
-          <span>VS Code · VS · Vim</span>
+          <span class="meta-label">TOOLS</span>
+          <span class="meta-value">VS Code · VS · Vim</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">LOCATION</span>
+          <span class="meta-value">Online</span>
         </div>
       </div>
     </header>
 
-    <section class="section">
+    <section class="section" id="projects">
       <div class="section-head">
-        <h2>Projects</h2>
-        <span class="section-note">公开仓库</span>
+        <h2>Selected Projects</h2>
+        <span class="section-note">01 — 02 / PROJECTS</span>
       </div>
 
-      <div class="project-grid">
-        <article class="card">
-          <div class="card-top">
+      <div class="project-list">
+
+        <article class="project">
+          <span class="project-number">01</span>
+          <div class="project-content">
             <h3>TodoManager</h3>
-            <a class="arrow" href="https://github.com/xunmouren/TodoManager" target="_blank" rel="noopener">GitHub ↗</a>
+            <p>
+              基于 Python + PySide6 的桌面待办事项管理工具，
+              使用 uv 管理依赖。主要关注本地使用和简洁交互。
+            </p>
+            <div class="card-tags">
+              <span>PYTHON</span>
+              <span>PYSIDE6</span>
+              <span>UV</span>
+            </div>
           </div>
-          <p>
-            基于 Python + PySide6 的桌面待办事项管理工具，使用 uv 管理依赖。
-            主要关注本地使用和简洁交互。
-          </p>
-          <div class="card-tags">
-            <span>Python</span>
-            <span>PySide6</span>
-            <span>uv</span>
-          </div>
+          <a class="project-link"
+             href="https://github.com/xunmouren/TodoManager"
+             target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
         </article>
 
-        <article class="card">
-          <div class="card-top">
+        <article class="project">
+          <span class="project-number">02</span>
+          <div class="project-content">
             <h3>EAM-System</h3>
-            <a class="arrow" href="https://github.com/xunmouren/EAM-System" target="_blank" rel="noopener">GitHub ↗</a>
+            <p>
+              员工活动管理系统，使用 Python 实现，
+              偏向后台管理与流程记录。
+            </p>
+            <div class="card-tags">
+              <span>PYTHON</span>
+              <span>BACKEND</span>
+              <span>MANAGEMENT</span>
+            </div>
           </div>
-          <p>
-            员工活动管理系统，使用 Python 实现，偏向后台管理与流程记录。
-          </p>
-          <div class="card-tags">
-            <span>Python</span>
-            <span>Backend</span>
-            <span>Management</span>
-          </div>
+          <a class="project-link"
+             href="https://github.com/xunmouren/EAM-System"
+             target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+          </a>
         </article>
+
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="about">
       <div class="section-head">
-        <h2>Stack</h2>
+        <h2>Tech Stack</h2>
+        <span class="section-note">WHAT I USE</span>
       </div>
 
       <div class="stack-grid">
         <div class="stack-item">
-          <h3>Languages</h3>
+          <h3>LANGUAGES</h3>
           <p>Python / C++ / Shell</p>
         </div>
         <div class="stack-item">
-          <h3>Environment</h3>
+          <h3>ENVIRONMENT</h3>
           <p>Linux 日常使用与开发</p>
         </div>
         <div class="stack-item">
-          <h3>Editor</h3>
+          <h3>EDITOR</h3>
           <p>VS Code / Visual Studio / Vim</p>
         </div>
         <div class="stack-item">
-          <h3>Interests</h3>
+          <h3>INTERESTS</h3>
           <p>AI 应用、自动化、桌面工具</p>
         </div>
       </div>
@@ -107,42 +142,54 @@
 
     <section class="section">
       <div class="section-head">
-        <h2>Now</h2>
+        <h2>Currently</h2>
+        <span class="section-note">2026 / NOW</span>
       </div>
+
       <ul class="timeline">
         <li>
           <span class="time">2026</span>
           <div>
             <strong>持续写小工具</strong>
-            <p>围绕 Python 桌面程序和日常效率工具，整理一些可复用的小模块。</p>
+            <p>
+              围绕 Python 桌面程序和日常效率工具，
+              整理一些可复用的小模块。
+            </p>
           </div>
         </li>
         <li>
-          <span class="time">当前</span>
+          <span class="time">NOW</span>
           <div>
             <strong>AI 方向学习中</strong>
-            <p>关注 AI 应用和 Linux 开发环境，偶尔记录一些实践。</p>
+            <p>
+              关注 AI 应用和 Linux 开发环境，
+              偶尔记录一些实践。
+            </p>
           </div>
         </li>
       </ul>
     </section>
 
-    <section class="section">
+    <section class="section" id="contact">
       <div class="section-head">
-        <h2>Contact</h2>
+        <h2>Get in Touch</h2>
       </div>
+
       <div class="contact-box">
-        <p>主要活跃在 GitHub，有问题直接开 issue 或提 PR。</p>
-        <a class="button" href="https://github.com/xunmouren" target="_blank" rel="noopener">
-          访问 GitHub
+        <p>主要活跃在 GitHub，有问题欢迎开 Issue 或提交 PR。</p>
+        <a class="button"
+           href="https://github.com/xunmouren"
+           target="_blank" rel="noopener noreferrer">
+          Visit GitHub ↗
         </a>
       </div>
     </section>
 
     <footer class="footer">
       <span>© 2026 YiXuan Li</span>
-      <span>Built with GitHub Pages</span>
+      <span>BUILT WITH HTML & CSS</span>
     </footer>
+
   </main>
 </body>
 </html>
