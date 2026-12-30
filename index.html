@@ -3,56 +3,145 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YiXuan Li</title>
+  <title>YiXuan Li · xunmouren</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <header>
-      <h1>YiXuan Li</h1>
-      <p class="handle">GitHub: <a href="https://github.com/xunmouren">xunmouren</a></p>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">xunmouren</p>
+        <h1>YiXuan Li</h1>
+        <p class="intro">
+          写 Python 和 C++，平时在 Linux 下折腾。最近主要在碰 AI 相关的东西，
+          也会做一些桌面小工具。
+        </p>
+        <div class="tags">
+          <span>Python</span>
+          <span>C++</span>
+          <span>Shell</span>
+          <span>Linux</span>
+          <span>AI / ML</span>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item">
+          <span class="meta-label">GitHub</span>
+          <a href="https://github.com/xunmouren" target="_blank" rel="noopener">@xunmouren</a>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Focus</span>
+          <span>AI · Linux · Desktop Tools</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Tools</span>
+          <span>VS Code · VS · Vim</span>
+        </div>
+      </div>
     </header>
 
-    <section>
-      <h2>About</h2>
-      <p>
-        写 Python 和 C++，平时用 Linux 多一点。最近在弄 AI 相关的东西，
-        也做一些桌面小工具。
-      </p>
+    <section class="section">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <span class="section-note">公开仓库</span>
+      </div>
+
+      <div class="project-grid">
+        <article class="card">
+          <div class="card-top">
+            <h3>TodoManager</h3>
+            <a class="arrow" href="https://github.com/xunmouren/TodoManager" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <p>
+            基于 Python + PySide6 的桌面待办事项管理工具，使用 uv 管理依赖。
+            主要关注本地使用和简洁交互。
+          </p>
+          <div class="card-tags">
+            <span>Python</span>
+            <span>PySide6</span>
+            <span>uv</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>EAM-System</h3>
+            <a class="arrow" href="https://github.com/xunmouren/EAM-System" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <p>
+            员工活动管理系统，使用 Python 实现，偏向后台管理与流程记录。
+          </p>
+          <div class="card-tags">
+            <span>Python</span>
+            <span>Backend</span>
+            <span>Management</span>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section>
-      <h2>Stack</h2>
-      <ul class="plain-list">
-        <li>Python / C++ / Shell</li>
-        <li>VS Code, Visual Studio, Vim</li>
-        <li>Linux 日常使用与开发</li>
+    <section class="section">
+      <div class="section-head">
+        <h2>Stack</h2>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-item">
+          <h3>Languages</h3>
+          <p>Python / C++ / Shell</p>
+        </div>
+        <div class="stack-item">
+          <h3>Environment</h3>
+          <p>Linux 日常使用与开发</p>
+        </div>
+        <div class="stack-item">
+          <h3>Editor</h3>
+          <p>VS Code / Visual Studio / Vim</p>
+        </div>
+        <div class="stack-item">
+          <h3>Interests</h3>
+          <p>AI 应用、自动化、桌面工具</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Now</h2>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="time">2026</span>
+          <div>
+            <strong>持续写小工具</strong>
+            <p>围绕 Python 桌面程序和日常效率工具，整理一些可复用的小模块。</p>
+          </div>
+        </li>
+        <li>
+          <span class="time">当前</span>
+          <div>
+            <strong>AI 方向学习中</strong>
+            <p>关注 AI 应用和 Linux 开发环境，偶尔记录一些实践。</p>
+          </div>
+        </li>
       </ul>
     </section>
 
-    <section>
-      <h2>Projects</h2>
-      <ul class="project-list">
-        <li>
-          <a href="https://github.com/xunmouren/TodoManager">TodoManager</a>
-          <span>桌面待办事项管理，Python + PySide6，用 uv 管理依赖。</span>
-        </li>
-        <li>
-          <a href="https://github.com/xunmouren/EAM-System">EAM-System</a>
-          <span>员工活动管理系统，Python 实现。</span>
-        </li>
-      </ul>
+    <section class="section">
+      <div class="section-head">
+        <h2>Contact</h2>
+      </div>
+      <div class="contact-box">
+        <p>主要活跃在 GitHub，有问题直接开 issue 或提 PR。</p>
+        <a class="button" href="https://github.com/xunmouren" target="_blank" rel="noopener">
+          访问 GitHub
+        </a>
+      </div>
     </section>
 
-    <section>
-      <h2>Contact</h2>
-      <p>
-        主要活跃在 GitHub，有问题直接开 issue 或提 PR。
-      </p>
-    </section>
-
-    <footer>
-      <p>© 2026 YiXuan Li</p>
+    <footer class="footer">
+      <span>© 2026 YiXuan Li</span>
+      <span>Built with GitHub Pages</span>
     </footer>
   </main>
 </body>
