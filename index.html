@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
@@ -126,7 +125,7 @@
                 </div>
 
                 <div class="project-grid">
-                    <article class="project-card">
+                    <a class="project-card" href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer">
                         <div class="project-top">
                             <span class="project-number">PROJECT / 01</span>
                             <span class="project-symbol">↗</span>
@@ -144,12 +143,12 @@
                             <span>uv</span>
                         </div>
 
-                        <a href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer" class="project-link">
+                        <div class="project-link">
                             <span data-i18n="projectView">View on GitHub</span> <span>↗</span>
-                        </a>
-                    </article>
+                        </div>
+                    </a>
 
-                    <article class="project-card">
+                    <a class="project-card" href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer">
                         <div class="project-top">
                             <span class="project-number">PROJECT / 02</span>
                             <span class="project-symbol">↗</span>
@@ -167,10 +166,10 @@
                             <span>Application</span>
                         </div>
 
-                        <a href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer" class="project-link">
+                        <div class="project-link">
                             <span data-i18n="projectView">View on GitHub</span> <span>↗</span>
-                        </a>
-                    </article>
+                        </div>
+                    </a>
                 </div>
             </section>
 
@@ -300,26 +299,22 @@
     </div>
 
     <script>
-        // Translation dictionary
         const translations = {
             en: {
                 navProjects: "Projects",
                 navAbout: "About",
                 navContact: "Contact",
-
                 heroEyebrow: "WELCOME TO MY SPACE",
                 heroGreeting: "Hi, I'm",
                 heroSubtitle: "Developer & curious learner.",
                 heroDescription: "I write Python and C++, spend quite a bit of time exploring Linux, and enjoy building desktop tools and experimenting with AI.",
                 heroButton: "Explore my work",
-
                 metaLocation: "BASED IN",
                 metaLocationValue: "Somewhere on Earth",
                 metaFocus: "FOCUS",
                 metaFocusValue: "Development · AI · Linux",
                 metaStatus: "CURRENT STATUS",
                 metaStatusValue: "Always learning",
-
                 infoGithubTitle: "Find me on GitHub",
                 infoGithubDescription: "Code, experiments and projects.",
                 infoStackTitle: "Main Stack",
@@ -327,23 +322,19 @@
                 infoInterestTitle: "Interests",
                 infoInterestDescription: "AI, automation and desktop tools.",
                 infoInterestFoot: "Building things that work.",
-
                 projectsTitle: "Selected Projects",
                 projectsNote: "A few things I've worked on",
                 todoDescription: "A desktop task management application built with Python and PySide6. Focused on a clean interface and practical daily workflows.",
                 eamDescription: "An employee activity management system built with Python, designed to organize and manage activity-related information.",
                 projectView: "View on GitHub",
-
                 aboutTitle: "A little about me",
                 aboutDescription: "I'm interested in software development, Linux and the possibilities of AI. I enjoy understanding how things work, trying new technologies, and turning small ideas into useful tools.",
-
                 stackTitle: "Tech Stack",
                 stackLanguages: "Languages",
                 stackEnvironment: "Environment",
                 stackTools: "Tools",
                 stackInterests: "Interests",
                 stackInterestsValue: "AI / Automation / Desktop Apps",
-
                 currentlyTitle: "Currently",
                 nowOneTitle: "Building small tools",
                 nowOneDescription: "Working on practical applications and personal projects.",
@@ -351,32 +342,26 @@
                 nowTwoDescription: "Learning about AI technologies and their applications.",
                 nowThreeTitle: "Learning by building",
                 nowThreeDescription: "Trying things out, solving problems and improving along the way.",
-
                 contactTitle: "Have something in mind?",
                 contactDescription: "Feel free to reach out through GitHub issues or pull requests.",
                 contactButton: "Find me on GitHub",
-
                 footerText: "Designed and built with care."
             },
-
             zh: {
                 navProjects: "项目",
                 navAbout: "关于",
                 navContact: "联系",
-
                 heroEyebrow: "欢迎来到我的个人空间",
                 heroGreeting: "你好，我是",
                 heroSubtitle: "开发者，也是一名持续学习者。",
                 heroDescription: "平时使用 Python 和 C++ 编写程序，也喜欢折腾 Linux、开发桌面小工具，以及探索 AI 相关技术。",
                 heroButton: "看看我的项目",
-
                 metaLocation: "所在位置",
                 metaLocationValue: "地球某处",
                 metaFocus: "关注方向",
                 metaFocusValue: "开发 · AI · Linux",
                 metaStatus: "当前状态",
                 metaStatusValue: "持续学习中",
-
                 infoGithubTitle: "在 GitHub 找到我",
                 infoGithubDescription: "代码、实验和个人项目。",
                 infoStackTitle: "主要技术栈",
@@ -384,23 +369,19 @@
                 infoInterestTitle: "感兴趣的方向",
                 infoInterestDescription: "AI、自动化和桌面工具。",
                 infoInterestFoot: "把想法变成实用工具。",
-
                 projectsTitle: "项目展示",
                 projectsNote: "一些正在做或做过的项目",
                 todoDescription: "使用 Python 和 PySide6 开发的桌面待办事项管理工具，注重简洁的界面和实用的日常操作。",
                 eamDescription: "使用 Python 开发的员工活动管理系统，用于整理和管理活动相关信息。",
                 projectView: "在 GitHub 查看",
-
                 aboutTitle: "关于我",
                 aboutDescription: "我对软件开发、Linux 和 AI 技术很感兴趣。喜欢研究事物的运行原理，尝试新技术，并把一些小想法逐渐做成真正能用的工具。",
-
                 stackTitle: "技术栈",
                 stackLanguages: "编程语言",
                 stackEnvironment: "使用环境",
                 stackTools: "开发工具",
                 stackInterests: "关注方向",
                 stackInterestsValue: "AI / 自动化 / 桌面应用",
-
                 currentlyTitle: "最近在做",
                 nowOneTitle: "开发一些小工具",
                 nowOneDescription: "持续完善实用应用和个人项目。",
@@ -408,11 +389,9 @@
                 nowTwoDescription: "学习 AI 相关技术及其实际应用。",
                 nowThreeTitle: "在实践中学习",
                 nowThreeDescription: "尝试新事物、解决问题，并不断改进。",
-
                 contactTitle: "有想交流的事情？",
                 contactDescription: "欢迎通过 GitHub Issue 或 Pull Request 与我交流。",
                 contactButton: "在 GitHub 找到我",
-
                 footerText: "用心设计与构建。"
             }
         };
@@ -421,7 +400,6 @@
         const themeToggle = document.getElementById("themeToggle");
         const languageToggle = document.getElementById("languageToggle");
 
-        // Read saved settings
         function getSavedValue(key, fallback) {
             try {
                 return localStorage.getItem(key) || fallback;
@@ -430,7 +408,6 @@
             }
         }
 
-        // Theme: all theme variables are scoped to the <html> element.
         function setTheme(theme, persist = true) {
             const nextTheme = theme === "light" ? "light" : "dark";
             const isDark = nextTheme === "dark";
@@ -463,10 +440,8 @@
             setTheme(html.dataset.theme === "dark" ? "light" : "dark");
         });
 
-        // Language
         function setLanguage(language) {
             const dictionary = translations[language] || translations.en;
-
             html.lang = language;
 
             document.querySelectorAll("[data-i18n]").forEach(element => {
@@ -496,7 +471,6 @@
             setLanguage(nextLanguage);
         });
 
-        // Scroll reveal
         function initReveal() {
             const elements = document.querySelectorAll(
                 ".section, .info-card, .project-card, .stack-item, .timeline li, .contact-box"
@@ -530,7 +504,6 @@
             elements.forEach(element => observer.observe(element));
         }
 
-        // Initialize
         setTheme(getSavedValue("portfolio-theme", "dark"), false);
         setLanguage(getSavedValue("portfolio-language", "en") === "zh" ? "zh" : "en");
         initReveal();
