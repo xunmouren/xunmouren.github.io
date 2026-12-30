@@ -100,16 +100,19 @@ button {
     position: sticky;
     top: 0;
     z-index: 20;
+    /* Full-bleed navigation background, while its contents align with .page */
+    width: 100vw;
     height: 56px;
+    margin-left: calc(50% - 50vw);
+    padding-inline: max(20px, calc((100vw - 860px) / 2));
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
     border-bottom: 1px solid var(--line);
-    background: var(--nav-bg);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    transition: background 0.25s ease, border-color 0.25s ease;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
 }
 
 .logo {
@@ -146,7 +149,10 @@ button {
 
 .icon-btn {
     display: inline-flex;
+    flex: 0 0 32px;
     width: 32px;
+    min-width: 32px;
+    max-width: 32px;
     height: 32px;
     align-items: center;
     justify-content: center;
@@ -157,6 +163,24 @@ button {
     color: var(--muted);
     cursor: pointer;
     transition: none;
+}
+
+#languageToggle,
+#themeToggle {
+    flex: 0 0 32px;
+    width: 32px;
+    min-width: 32px;
+    max-width: 32px;
+    height: 32px;
+}
+
+.language-icon {
+    display: inline-flex;
+    width: 17px;
+    height: 17px;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
 }
 
 .icon-btn:focus-visible {
@@ -743,6 +767,7 @@ button {
     }
 
     .nav {
+        padding-inline: 16px;
         height: 56px;
         gap: 12px;
     }
