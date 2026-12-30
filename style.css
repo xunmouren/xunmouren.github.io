@@ -1031,3 +1031,83 @@ html[data-theme="dark"] .stack-item,
 html[data-theme="dark"] .project-card {
     border-color: var(--glass-border);
 }
+
+
+/* ========================================
+   Navigation — Full-width glass header
+======================================== */
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    isolation: isolate;
+
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    /* 导航内容仍然与页面主体对齐 */
+    background: transparent;
+    border: 0;
+}
+
+/* 背景延伸至整个浏览器视口 */
+.nav::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+
+    background: var(--nav-bg);
+    backdrop-filter: blur(24px) saturate(150%);
+    -webkit-backdrop-filter: blur(24px) saturate(150%);
+
+    pointer-events: none;
+}
+
+/* 全宽、极淡的渐隐分隔线 */
+.nav::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 100vw;
+    height: 1px;
+    transform: translateX(-50%);
+
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(130, 151, 185, 0.035) 12%,
+        rgba(130, 151, 185, 0.09) 50%,
+        rgba(130, 151, 185, 0.035) 88%,
+        transparent 100%
+    );
+
+    pointer-events: none;
+}
+
+/* 浅色主题 */
+html[data-theme="light"] {
+    --nav-bg: rgba(248, 250, 255, 0.48);
+}
+
+/* 深色主题 */
+html[data-theme="dark"] {
+    --nav-bg: rgba(11, 16, 32, 0.52);
+}
+
+/* 移动端 */
+@media (max-width: 560px) {
+    .nav {
+        height: 56px;
+        gap: 12px;
+    }
+}
