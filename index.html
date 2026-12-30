@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="zh" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,13 +26,18 @@
                 <div class="settings">
                     <button class="icon-btn language-btn" id="languageToggle" type="button"
                         aria-label="Switch language" title="Switch language">
-                        <span class="language-icon" aria-hidden="true">文</span>
+                        <span class="language-label" aria-hidden="true">EN</span>
                     </button>
                     <button class="icon-btn" id="themeToggle" type="button"
-                        aria-label="Switch to light theme" title="Switch theme">
-                        <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <circle cx="12" cy="12" r="4"/>
-                            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+                        aria-label="Switch to light theme" title="Switch to light theme">
+                        <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <g class="theme-icon-sun">
+                                <circle cx="12" cy="12" r="4.25"/>
+                                <path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M19.07 4.93 17.3 6.7M6.7 17.3l-1.77 1.77"/>
+                            </g>
+                            <g class="theme-icon-moon">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/>
+                            </g>
                         </svg>
                     </button>
                 </div>
@@ -126,7 +131,7 @@
                 </div>
 
                 <div class="project-grid">
-                    <a class="project-card" href="https://github.com/xunmouren/TodoManager" target="_blank" rel="noopener noreferrer">
+                    <a class="project-card" href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer">
                         <div class="project-top">
                             <span class="project-number">PROJECT / 01</span>
                             <span class="project-symbol">↗</span>
@@ -149,7 +154,7 @@
                         </div>
                     </a>
 
-                    <a class="project-card" href="https://github.com/xunmouren/EAM-System" target="_blank" rel="noopener noreferrer">
+                    <a class="project-card" href="https://github.com/xunmouren" target="_blank" rel="noopener noreferrer">
                         <div class="project-top">
                             <span class="project-number">PROJECT / 02</span>
                             <span class="project-symbol">↗</span>
@@ -418,11 +423,6 @@
             html.dataset.theme = nextTheme;
             html.style.colorScheme = nextTheme;
 
-            const icon = themeToggle.querySelector(".theme-icon");
-            icon.innerHTML = isDark
-                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
-                : '<path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/>';
-
             const label = isDark ? "Switch to light theme" : "Switch to dark theme";
             themeToggle.setAttribute("aria-label", label);
             themeToggle.setAttribute("title", label);
@@ -454,11 +454,10 @@
                 }
             });
 
-            languageToggle.querySelector(".language-icon").textContent = language === "en" ? "文" : "A";
-            languageToggle.setAttribute(
-                "aria-label",
-                language === "en" ? "切换到中文" : "Switch to English"
-            );
+            languageToggle.querySelector(".language-label").textContent = language === "en" ? "EN" : "中文";
+            const languageLabel = language === "en" ? "切换到中文" : "Switch to English";
+            languageToggle.setAttribute("aria-label", languageLabel);
+            languageToggle.setAttribute("title", languageLabel);
 
             document.title = language === "en"
                 ? "Yixuan Li · xunmouren"
@@ -507,7 +506,7 @@
             elements.forEach(element => observer.observe(element));
         }
 
-        setTheme(getSavedValue("portfolio-theme", "dark"), false);
+        setTheme(getSavedValue("portfolio-theme", "light"), false);
         setLanguage(getSavedValue("portfolio-language", "en") === "zh" ? "zh" : "en");
         initReveal();
     </script>
